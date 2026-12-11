@@ -28,7 +28,8 @@ const PEOPLE=[
   {id:"personne10",name:"Antoinette",color:"#4338ca"},
   {id:"personne11",name:"Nino",color:"#881337",hours:"14h-17h sauf le mardi (⚠️Contacter Melina avant)"},
   {id:"personne12",name:"Nicole",color:"#ec4899"},
-  {id:"personne13",name:"Rosa Fede",color:"#facc15"}
+  {id:"personne13",name:"Rosa Fede",color:"#facc15"},
+  {id:"personne14",name:"Evelyne",color:"#6BF863"}
 ];
 /* ================================================================================ */
 
